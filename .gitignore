@@ -6,3 +6,5 @@ amazon-config.php
 test.php
 log.txt
 /test-cases/log.txt
+config.bat
+node_modules
